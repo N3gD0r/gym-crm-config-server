@@ -17,10 +17,15 @@ gym:
       queues:
         match: gym.crm.user.match
         change: gym.crm.user.change-password
+        training: gym.crm.trainer.workload
+        training-query: gym.crm.trainer.workload
       routing-keys:
         user-match: gym.crm.user.match
         user-change: gym.crm.user.change-password
+        training: gym.crm.trainer.workload
+        training-query: gym.crm.trainer.workload
       exchanges:
         security: gym.crm.security.requests
+        training: gym.crm.training
         events: gym.crm.events
         events-dlx: gym.crm.events.dlx
